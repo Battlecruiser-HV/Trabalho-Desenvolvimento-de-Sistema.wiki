@@ -13,6 +13,6 @@ A ser definido*
 
 **MATEUS HANNONEN VIEIRA**
 
-**GABRIEL HANNONEN VIEIRA**
+[GABRIEL HANNONEN VIEIRA](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Gabriel-Hannonen-Vieira)
 
 **MOISÉS SANTANA**
