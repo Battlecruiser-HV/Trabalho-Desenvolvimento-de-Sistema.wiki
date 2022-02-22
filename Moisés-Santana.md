@@ -1,2 +1,2 @@
 Me chamo Moisés, tenho 18 anos, faço o curso de Sistemas de Informação na Universidade Presbiteriana Mackenzie, atualmente estou no 3° semestre.
-Escolhi esse curso pois gosto muito da área tecnológica, desde hardware até desenvolvimentos de software e esse curso aborda esses temas.
+Escolhi esse curso pois gosto muito da área tecnológica, desde hardware até software e esse curso aborda esses temas.
