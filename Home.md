@@ -1,7 +1,7 @@
 ## Descrição
 
 **Tema**:
-Plataforma de venda de serviços de programadores focada no mercado de Jogos Digitais.
+Plataforma de venda de serviços de programadores
 
 **Nome**:
 A ser definido*
