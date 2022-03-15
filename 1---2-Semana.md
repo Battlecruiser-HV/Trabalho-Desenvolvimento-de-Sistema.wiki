@@ -5,19 +5,18 @@ Até esse momento essa primeira etapa vem se demonstrando bem desafiadora devido
 
 **Diagrama de Atividade**
 
-**Primeiro Modelo**
 
+**Primeiro Modelo**
 ![Diagrama de atividade - Trabalho](https://user-images.githubusercontent.com/90905651/158295219-0b82becd-01e1-465f-9a0a-a2277afdd16f.png)
 
 
 **Segundo Modelo**
-
 ![Diagrama de Atividade 2 - Trabalho](https://user-images.githubusercontent.com/90905651/158295243-60e56a6a-27a4-43d6-aa13-969561e2b2a3.png)
 
 
 **Modelo de Classes de Domínio**
 
-**Primeiro Modelo**
 
+**Primeiro Modelo**
 ![WhatsApp Image 2022-03-14 at 23 32 36](https://user-images.githubusercontent.com/90905651/158295267-dd11bd62-b8ac-4ec4-9383-c3b02ec3c083.jpeg)
 
