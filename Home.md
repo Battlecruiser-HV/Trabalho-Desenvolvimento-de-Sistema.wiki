@@ -16,3 +16,7 @@ A ser definido*
 [GABRIEL HANNONEN VIEIRA](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Gabriel-Hannonen-Vieira)
 
 [MOISÉS SANTANA](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Mois%C3%A9s-Santana)
+
+## Diário do Trabalho
+
+1-2 Semanas
