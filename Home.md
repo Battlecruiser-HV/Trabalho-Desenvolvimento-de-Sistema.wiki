@@ -19,4 +19,7 @@ A ser definido*
 
 ## Diário do Trabalho
 
-1-2 Semanas
+**1 Semana**
+**2 Semana**
+
+***
