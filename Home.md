@@ -1,6 +1,6 @@
 ## Descrição
 
-**Tema**:
+[**Tema**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Tema-do-Trabalho):
 Plataforma de venda de serviços de programadores
 
 **Nome**:
