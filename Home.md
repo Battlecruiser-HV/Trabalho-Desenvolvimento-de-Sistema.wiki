@@ -19,8 +19,8 @@ A ser definido*
 
 ## Diário do Trabalho
 
-**1 Semana**
+**1 Semana: ** Produção do primeiro Diagrama de Atividades e do primeiro Modelo de Classes de Domínio
 
-**2 Semana**
+**2 Semana: ** Produção do primeiro Diagrama de Atividades e do primeiro Modelo de Classes de Domínio
 
 ***
