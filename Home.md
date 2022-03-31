@@ -23,4 +23,8 @@ A ser definido*
 
 [**2 Semana:**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/1---2-Semana) Produção do primeiro Diagrama de Atividades e do primeiro Modelo de Classes de Domínio
 
+[**3 Semana:**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/3-4-Semana) Correção do Diagrama de Atividades e do Modelo de Classes de Domínio, Criação da primeira versão do Diagrama de Casos de uso, especificação de Casos de uso essenciais e seus protótipos
+
+[**4 Semana:**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/3-4-Semana) Correção do Diagrama de Atividades e do Modelo de Classes de Domínio, Criação da primeira versão do Diagrama de Casos de uso, especificação de Casos de uso essenciais e seus protótipos
+
 ***
