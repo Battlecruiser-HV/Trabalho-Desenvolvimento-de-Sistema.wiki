@@ -8,7 +8,8 @@ Nessas duas semanas o nosso grupo realizou a correção dos diagramas de classe 
 ***
 
 ## **Diagrama de Classes**
-![DevSys II (1)](https://user-images.githubusercontent.com/78962671/161167770-4ef06ada-9e46-47c8-8f8d-8855af6b075a.png)
+![DevSys II](https://user-images.githubusercontent.com/78962671/161168723-ccef7015-f579-4b18-809d-608b2152fc16.jpeg)
+
 
 ***
 
