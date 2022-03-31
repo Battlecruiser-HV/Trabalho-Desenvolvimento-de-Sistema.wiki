@@ -1,4 +1,5 @@
 ## **Atividade da semana:**
 
-Nessas duas semanas o nosso grupo realizou a construção do primeiro diagrama de atividades e do primeiro modelo de classes de domínio.
-Até esse momento essa primeira etapa vem se demonstrando bem desafiadora devido a novidade do tema do nosso projeto e do primeiro encontro com o diagrama de atividade, entretanto, nós acreditamos que a partir dos primeiros feedbacks será possível construir modelos ainda mais completos e de melhor qualidade.
+Nessas duas semanas o nosso grupo realizou a correção dos diagramas de classe e Atividade, além disso, o grupo criou a primeira versão do diagrama do caso de uso, e cada um de seus membros criou uma versão mais in-depth dos casos de usos essenciais, juntos com os protótipos para dar suporte a ideia .
+
+***
