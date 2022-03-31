@@ -1,5 +1,4 @@
 
-***
 ## **Atividade da semana:**
 
 Nessas duas semanas o nosso grupo realizou a construção do primeiro diagrama de atividades e do primeiro modelo de classes de domínio.
