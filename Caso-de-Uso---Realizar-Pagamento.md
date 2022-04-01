@@ -5,6 +5,6 @@
 
 ***
 
-## **Protótipo*
+## **Protótipo**
 ![Screenshot_58](https://user-images.githubusercontent.com/78962671/161171607-4b9e7e66-ded7-424c-a004-72452bd2ab79.png)
 *
