@@ -13,3 +13,7 @@ Nessas duas semanas o nosso grupo realizou a correção dos diagramas de classe 
 
 ***
 
+##Diagrama de Casos de Uso
+
+
+***
