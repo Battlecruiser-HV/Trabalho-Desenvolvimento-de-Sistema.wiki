@@ -21,6 +21,7 @@ A ser definido*
 
 [Realizar Pagamentos - Gabriel Hannonen Vieira](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Caso-de-Uso---Realizar-Pagamento)
 
+[Aplicar para Vaga - Moises Alcantara](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Caso-de-Uso-Aplicar-para-Vaga)
 ## Diário do Trabalho
 
 [**1 Semana:**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/1---2-Semana) Produção do primeiro Diagrama de Atividades e do primeiro Modelo de Classes de Domínio
