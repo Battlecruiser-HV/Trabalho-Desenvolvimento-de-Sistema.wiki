@@ -19,6 +19,8 @@ A ser definido*
 
 ## Entrega Trabalho, Protótipo e Casos de Usos
 
+[Realizar Pagamentos - Gabriel Hannonen Vieira]()
+
 ## Diário do Trabalho
 
 [**1 Semana:**](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/1---2-Semana) Produção do primeiro Diagrama de Atividades e do primeiro Modelo de Classes de Domínio
