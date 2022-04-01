@@ -17,7 +17,7 @@ A ser definido*
 
 [MOISÉS SANTANA](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Mois%C3%A9s-Santana)
 
-## Trabalho, Protótipo e Caso de Uso
+## Entrega Trabalho, Protótipo e Casos de Usos
 
 ## Diário do Trabalho
 
