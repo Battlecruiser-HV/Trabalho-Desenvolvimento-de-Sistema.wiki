@@ -15,5 +15,7 @@ Nessas duas semanas o nosso grupo realizou a correção dos diagramas de classe 
 
 ## **Diagrama de Casos de Uso**
 
+![Casos de uso - Des  Sist  II ](https://user-images.githubusercontent.com/90905651/161180955-158618cd-18dc-41b0-abf0-32ace0743df7.png)
+
 
 ***
