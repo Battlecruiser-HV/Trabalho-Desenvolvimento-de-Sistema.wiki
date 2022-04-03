@@ -31,7 +31,7 @@ HRDevs
 
 [Modelos de Classe de Domínio](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Modelo-de-Classe-de-Dom%C3%ADnio)
 
-Modelos de Caso de Uso
+[Modelos de Caso de Uso](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Modelos-de-Caso-de-Uso)
 
 Protótipos
 
