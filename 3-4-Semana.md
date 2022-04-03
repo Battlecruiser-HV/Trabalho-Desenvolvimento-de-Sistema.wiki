@@ -4,6 +4,8 @@ Nessas duas semanas o nosso grupo realizou a correção dos diagramas de classe 
 
 ## **Diagrama de Atividade**
 
+![Diagrama de atividade - Trabalho(3)](https://user-images.githubusercontent.com/90905651/161406658-8e5c42cf-33fc-4991-86b1-1b4287d2d8e8.png)
+
 
 ***
 
