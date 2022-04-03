@@ -29,7 +29,7 @@ HRDevs
 
 [Diagramas de Atividade](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Diagramas-de-Atividade)
 
-Diagrama de Classe de Domínio
+[Modelos de Classe de Domínio](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Modelo-de-Classe-de-Dom%C3%ADnio)
 
 Modelos de Caso de Uso
 
