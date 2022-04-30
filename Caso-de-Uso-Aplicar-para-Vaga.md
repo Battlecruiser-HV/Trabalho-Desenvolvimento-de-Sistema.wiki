@@ -1,7 +1,8 @@
 # Especificação do cenário - Aplicar para Vaga
 _Feito por Moisés Cavalcanti de Santana_
 
-![image](https://user-images.githubusercontent.com/92544482/161173652-78846f4e-e0ea-45c8-9949-224aa01e130d.png)
+![image](https://user-images.githubusercontent.com/92544482/166115303-cdc3b6eb-cd1d-41be-aa4c-9de2cee3a7e3.png)
+z
 
 ![image](https://user-images.githubusercontent.com/92544482/161173739-6c65bb18-7623-4c22-9c2e-64972df5524b.png)
 
