@@ -23,3 +23,10 @@ _Feito por Moisés Cavalcanti de Santana_
 ![image](https://user-images.githubusercontent.com/92544482/166115490-ed38ca1f-ca11-4fc7-a802-ec652a688c80.png)
 
 
+# Diagrama de Sequência - Aplicar para Vaga
+
+![image](https://user-images.githubusercontent.com/92544482/166115728-e90dcd8c-4a16-4759-af8e-875599738d08.png)
+
+
+
+
