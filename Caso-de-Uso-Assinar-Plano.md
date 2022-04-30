@@ -1,5 +1,10 @@
 *Feito Por Gabriel Hannonen Vieira*
 
+![Screenshot_49](https://user-images.githubusercontent.com/78962671/166125264-0b63ddda-2782-441e-9b6f-61852378cc37.png)
+![Screenshot_50](https://user-images.githubusercontent.com/78962671/166125268-ce4c0fa2-d314-4816-88f8-1907331e1fee.png)
+
+***
+## **Apos Correções**
 ![Screenshot_97](https://user-images.githubusercontent.com/78962671/166124194-37dc3f99-a539-4422-bea1-32c1399e137e.png)
 ![Screenshot_98](https://user-images.githubusercontent.com/78962671/166124195-f2531504-41c5-4508-a862-9fd786fb0ba4.png)
 
