@@ -1,4 +1,5 @@
 ## Modelos de Classe de Domínio
 
-![WhatsApp Image 2022-04-02 at 22 36 08](https://user-images.githubusercontent.com/90905651/161407516-c7bcb3e5-9f16-4aae-9f04-6a1499f9566a.jpeg)
+
+![DevSys II (2)](https://user-images.githubusercontent.com/78962671/166126499-cce6f6a0-327a-4675-83ca-b70352e34fe6.png)
 
