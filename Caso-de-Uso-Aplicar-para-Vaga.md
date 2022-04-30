@@ -5,6 +5,16 @@ _Feito por Moisés Cavalcanti de Santana_
 
 ![image](https://user-images.githubusercontent.com/92544482/161173739-6c65bb18-7623-4c22-9c2e-64972df5524b.png)
 
+### Após correções feitas. 
+
+![image](https://user-images.githubusercontent.com/92544482/166115447-d80b6b0a-a349-4c25-bead-57d27a54d3df.png)
+
+![image](https://user-images.githubusercontent.com/92544482/166115470-c2495473-2f4b-4647-bf58-9ae37e6410da.png)
+
+![image](https://user-images.githubusercontent.com/92544482/166115490-ed38ca1f-ca11-4fc7-a802-ec652a688c80.png)
+
+
+
 
 # Protótipo 
 
