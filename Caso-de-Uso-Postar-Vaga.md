@@ -28,6 +28,10 @@ _feito por Mateus Hannonen Vieira_
 
 ![img4 1](https://user-images.githubusercontent.com/90905651/166127147-803454c7-d1d3-44ab-8aa5-47c2afa72cdc.PNG)
 
+# Diagrama de Sequência
+
+![Diagrama de Sequência - Mateus Hannonen](https://user-images.githubusercontent.com/90905651/166127154-4558e63b-156f-412e-83fe-37ad179eb21b.png)
+
 ***
 
 # Especificação Caso de Uso Antiga (sem correção)
