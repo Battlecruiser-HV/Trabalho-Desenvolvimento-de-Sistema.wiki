@@ -4,8 +4,6 @@
 
 ## Modelos de Caso de Uso
 
-![Casos de uso - Des  Sist  II (1)](https://user-images.githubusercontent.com/90905651/161407553-083a1faa-7fbe-45c4-a51c-8f170c331233.png)
-
-
+![Casos de uso - Des  Sist  II (3)](https://user-images.githubusercontent.com/90905651/166127199-6e62497f-0f9f-4f0c-8421-bdbc50ff27c1.png)
 
 
