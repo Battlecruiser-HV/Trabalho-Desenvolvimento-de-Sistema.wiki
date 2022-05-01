@@ -17,7 +17,7 @@ HRDevs
 
 [MOISÉS SANTANA](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Mois%C3%A9s-Santana)
 
-## Entrega Trabalho, Protótipo e Casos de Usos
+## Entrega Trabalho, Protótipo, Casos de Usos e Diagramas Sequência
 
 [Assinar Plano - Gabriel Hannonen Vieira](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/wiki/Caso-de-Uso-Assinar-Plano)
 
