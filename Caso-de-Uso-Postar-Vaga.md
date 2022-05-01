@@ -4,8 +4,31 @@ _feito por Mateus Hannonen Vieira_
 
 ### Arquivo do documento: [Template de Caso de Uso - Mateus Hannonen - Postar Vaga (edição1).pdf](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/files/8598080/Template.de.Caso.de.Uso.-.Mateus.Hannonen.-.Postar.Vaga.edicao1.pdf)
 
-***
+# Protótipo
 
+## Fluxo Principal
+
+![Img1](https://user-images.githubusercontent.com/90905651/166127121-05e4ab0f-51ea-4e55-83e5-95ccb9a9a90b.PNG)
+
+![img2](https://user-images.githubusercontent.com/90905651/166127125-fad2c940-1f02-451c-b9a5-cbddbabffea2.PNG)
+
+![img3](https://user-images.githubusercontent.com/90905651/166127126-2e014d73-70be-412f-936a-3b3ffc71a864.PNG)
+
+![img4](https://user-images.githubusercontent.com/90905651/166127128-e0590525-b3e2-4eae-823f-3b458888797a.PNG)
+
+![img5](https://user-images.githubusercontent.com/90905651/166127132-4277e0b6-65e8-47ef-823e-5527a52f32c9.PNG)
+
+![img6](https://user-images.githubusercontent.com/90905651/166127134-db60a13b-bbd8-4e68-a6c0-2d275745c1e5.PNG)
+
+## Fluxo Alternativo
+
+![img2 1](https://user-images.githubusercontent.com/90905651/166127145-a615664c-37b6-4278-ba4f-6ebbb8dc21d7.PNG)
+
+![img3 1](https://user-images.githubusercontent.com/90905651/166127146-f8a300af-bddf-4779-af50-41147ac024c3.PNG)
+
+![img4 1](https://user-images.githubusercontent.com/90905651/166127147-803454c7-d1d3-44ab-8aa5-47c2afa72cdc.PNG)
+
+***
 
 # Especificação Caso de Uso Antiga (sem correção)
 ### Arquivo do documento: [Caso de Uso Mateus Hannonen.pdf](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/files/8394034/Caso.de.Uso.Mateus.Hannonen.pdf)
