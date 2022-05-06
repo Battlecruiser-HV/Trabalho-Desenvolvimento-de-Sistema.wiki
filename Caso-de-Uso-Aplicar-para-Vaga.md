@@ -25,7 +25,8 @@ _Feito por Moisés Cavalcanti de Santana_
 
 # Diagrama de Sequência - Aplicar para Vaga
 
-![image](https://user-images.githubusercontent.com/92544482/166115728-e90dcd8c-4a16-4759-af8e-875599738d08.png)
+![image](https://user-images.githubusercontent.com/92544482/167223693-0ceb3c5c-4cfb-44dd-8bde-218e0ee05ba4.png)
+
 
 
 
