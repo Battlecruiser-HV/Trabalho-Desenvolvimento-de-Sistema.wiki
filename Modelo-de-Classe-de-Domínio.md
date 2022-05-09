@@ -1,5 +1,4 @@
 ## Modelos de Classe de Domínio
 
-
-![DevSys II (2)](https://user-images.githubusercontent.com/78962671/166126499-cce6f6a0-327a-4675-83ca-b70352e34fe6.png)
+![DevSys II (3)](https://user-images.githubusercontent.com/78962671/167323045-65ddaeef-6873-4efa-9dbc-b9064f78825d.png)
 
