@@ -13,7 +13,12 @@
 ***
 ## **Diagrama de sequencia**
  
-![Diagrama de sequencia](https://user-images.githubusercontent.com/78962671/166124215-2134d7c4-f29d-4d02-9ea6-0f3ec9330fb0.png)
+![Diagrama de sequencia (2)](https://user-images.githubusercontent.com/78962671/167322965-2f7b7214-345c-4a0b-8c62-ddf55f7d85e2.png)
+
+***
+## **Diagrama de Classe de Projeto**
+
+![Blank diagram](https://user-images.githubusercontent.com/78962671/167322981-597aff41-20c7-4871-9616-0604520c2144.png)
 
 
 ## **Protótipo**
