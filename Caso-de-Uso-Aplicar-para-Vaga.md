@@ -29,7 +29,8 @@ _Feito por Moisés Cavalcanti de Santana_
 
 # Diagrama de Classes de Projeto
 
-![image](https://user-images.githubusercontent.com/92544482/167325988-a5b2a6e3-26d0-4bd0-b3be-ac7a86fd383d.png)
+![image](https://user-images.githubusercontent.com/92544482/167326170-58e98b84-2ecd-4a59-b0e1-242f67cf1fde.png)
+
 
 
 
