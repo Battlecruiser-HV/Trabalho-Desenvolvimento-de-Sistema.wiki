@@ -27,6 +27,10 @@ _Feito por Moisés Cavalcanti de Santana_
 
 ![image](https://user-images.githubusercontent.com/92544482/167223693-0ceb3c5c-4cfb-44dd-8bde-218e0ee05ba4.png)
 
+# Diagrama de Classes de Projeto
+
+![image](https://user-images.githubusercontent.com/92544482/167325988-a5b2a6e3-26d0-4bd0-b3be-ac7a86fd383d.png)
+
 
 
 
