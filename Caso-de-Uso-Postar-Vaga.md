@@ -10,9 +10,9 @@ _feito por Mateus Hannonen Vieira_
 
 ![Img1](https://user-images.githubusercontent.com/90905651/166127121-05e4ab0f-51ea-4e55-83e5-95ccb9a9a90b.PNG)
 
-![img2](https://user-images.githubusercontent.com/90905651/166127125-fad2c940-1f02-451c-b9a5-cbddbabffea2.PNG)
+![TELA2](https://user-images.githubusercontent.com/90905651/167323958-37c113c9-059c-4d82-8a2c-921791ac9c2f.PNG)
 
-![img3](https://user-images.githubusercontent.com/90905651/166127126-2e014d73-70be-412f-936a-3b3ffc71a864.PNG)
+![Tela3](https://user-images.githubusercontent.com/90905651/167323997-8f88ad37-34a7-4ddf-a211-0278417f978e.PNG)
 
 ![img4](https://user-images.githubusercontent.com/90905651/166127128-e0590525-b3e2-4eae-823f-3b458888797a.PNG)
 
@@ -22,15 +22,17 @@ _feito por Mateus Hannonen Vieira_
 
 ## Fluxo Alternativo
 
-![img2 1](https://user-images.githubusercontent.com/90905651/166127145-a615664c-37b6-4278-ba4f-6ebbb8dc21d7.PNG)
-
-![img3 1](https://user-images.githubusercontent.com/90905651/166127146-f8a300af-bddf-4779-af50-41147ac024c3.PNG)
+![TELA3 1](https://user-images.githubusercontent.com/90905651/167324032-2e09f023-1e8c-4077-9c2e-00e3980f2670.PNG)
 
 ![img4 1](https://user-images.githubusercontent.com/90905651/166127147-803454c7-d1d3-44ab-8aa5-47c2afa72cdc.PNG)
 
 # Diagrama de Sequência
 
-![Diagrama de Sequência - Mateus Hannonen](https://user-images.githubusercontent.com/90905651/166127154-4558e63b-156f-412e-83fe-37ad179eb21b.png)
+![Diagrama de Sequência - Mateus Hannonen](https://user-images.githubusercontent.com/90905651/167324079-a5098a49-5511-43dc-9b91-d89b994ff4e3.png)
+
+# Diagrama de Classes de Projeto
+
+![Diagrama de Classes de Projeto - Mateus Hannonen Vieira](https://user-images.githubusercontent.com/90905651/167324087-832647b0-5513-4da8-8b06-246b6d290e69.png)
 
 ***
 
