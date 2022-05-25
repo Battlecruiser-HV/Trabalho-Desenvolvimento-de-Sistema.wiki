@@ -36,7 +36,7 @@ _feito por Mateus Hannonen Vieira_
 
 # Diagrama de Classes de Projeto
 
-![Diagrama de Classes de Projeto - Mateus Hannonen Vieira(1)](https://user-images.githubusercontent.com/90905651/170337846-9590b8aa-b6a6-4486-9f6c-178dfa630bcf.png)
+![Diagrama de Classes de Projeto - Mateus Hannonen Vieira(2)](https://user-images.githubusercontent.com/90905651/170344821-0c7de224-2aef-4b4e-b601-4df32cf35eb3.png)
 
 ***
 
