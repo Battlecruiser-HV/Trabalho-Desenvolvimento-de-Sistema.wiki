@@ -2,7 +2,7 @@ _feito por Mateus Hannonen Vieira_
 
 # Especificação Caso de Uso Corrigida
 
-### Arquivo do documento: [Template de Caso de Uso - Mateus Hannonen - Postar Vaga (edição1).pdf](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/files/8648183/Template.de.Caso.de.Uso.-.Mateus.Hannonen.-.Postar.Vaga.edicao1.pdf)
+### Arquivo do documento: [Template de Caso de Uso - Mateus Hannonen - Postar Vaga (edição1).pdf](https://github.com/Battlecruiser-HV/Trabalho-Desenvolvimento-de-Sistema/files/8773607/Template.de.Caso.de.Uso.-.Mateus.Hannonen.-.Postar.Vaga.edicao1.pdf)
 
 # Protótipo
 
@@ -26,13 +26,17 @@ _feito por Mateus Hannonen Vieira_
 
 ![img4 1](https://user-images.githubusercontent.com/90905651/166127147-803454c7-d1d3-44ab-8aa5-47c2afa72cdc.PNG)
 
+## Fluxo Exceção
+
+![ImgProt7](https://user-images.githubusercontent.com/90905651/170337574-70f675cb-12a9-4c7c-888f-2bd8feca470f.PNG)
+
 # Diagrama de Sequência
 
-![Diagrama de Sequência - Mateus Hannonen](https://user-images.githubusercontent.com/90905651/167324079-a5098a49-5511-43dc-9b91-d89b994ff4e3.png)
+![Diagrama de Sequência Oficial](https://user-images.githubusercontent.com/90905651/170337734-4c49e753-9a5a-414c-95e9-65d9b40d290e.png)
 
 # Diagrama de Classes de Projeto
 
-![Diagrama de Classes de Projeto - Mateus Hannonen Vieira](https://user-images.githubusercontent.com/90905651/167324087-832647b0-5513-4da8-8b06-246b6d290e69.png)
+![Diagrama de Classes de Projeto - Mateus Hannonen Vieira(1)](https://user-images.githubusercontent.com/90905651/170337846-9590b8aa-b6a6-4486-9f6c-178dfa630bcf.png)
 
 ***
 
